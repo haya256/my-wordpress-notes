@@ -1,0 +1,13 @@
+{
+  "name": "my-wordpress-notes",
+  "subject": "WordPress",
+  "owner_org": "WordPress Foundation・WordPress.org の開発コミュニティ",
+  "support_name": "WordPress.org ドキュメント",
+  "support_url": "https://wordpress.org/documentation/",
+  "description": "WordPress について学んだことをまとめた、自分用の非公式な学習ノート",
+  "github": "haya256/my-wordpress-notes",
+  "author": "haya256",
+  "template_repo": "haya256/my-notes-template",
+  "is_template": false,
+  "ask_example": "固定ページと投稿はどう使い分けるの？"
+}

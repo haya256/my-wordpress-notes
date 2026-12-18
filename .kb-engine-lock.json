@@ -1,0 +1,17 @@
+{
+  "_説明": "notes.py update が書く。手で直さない。取りこんだテンプレートの版と、共通の部分の中身(sha256)の記録",
+  "template": "haya256/my-notes-template",
+  "source": "haya256/my-notes-template",
+  "commit": "3aea8972577468160941a86fbd54681b8f50843e",
+  "updated": "2026-12-18",
+  "files": {
+    "notes.py": "8631b3b89a94c240b0cdf8d02d0d8a08cec59e72ed3cab7247f89c81acaf1e90",
+    "KB_GUIDE.md": "1f082c3c9e9fa9cf870b9568d9e3de7ed53ee2240710e9ecaf91af2e371a5d5a",
+    "kb-engine.json": "34d900588d49f8522daae77c6048693de684f48883da945b2a70aad733079d8a",
+    "docs/_template.md": "8205fbb1ba17ea11aaa2b626171f386d225801f1e37a0fea864993a7c0efd65b",
+    "_layouts/article.html": "42a017c71cee0c01ee4a2a3dec9b85f575652e84449f60c41bdf6638779146ee",
+    "_includes/footer_custom.html": "5ba1626aeb6eff50a35083376e48c9c2bc8c1a1114ff48697bb3d548fe0a2868",
+    "_includes/head_custom.html": "99ea8245f4afef809e03821bcf8a428661081cdafadc2ae791b5c7fb8ac457a4",
+    "_includes/lunr/custom-index.js": "cf2c1126d640f321f6f605e6fb77cbb2b4fa90836a6ba24d4951296418e48609"
+  }
+}
