@@ -23,6 +23,7 @@ WordPress本体の機能のほか、WordPressと一緒によく使う外部の�
 
 | 記事 | 内容 |
 |---|---|
+| [WordPress サイトを静的な HTML サイトにする(検索つき)](docs/01-static-export.md) | WordPress を HTML・CSS・JavaScript だけのサイトに書き出し、Pagefind で検索を付ける方法 |
 
 <!-- toc:end -->
 

@@ -83,6 +83,7 @@ claude
 
 | ファイル | 内容 |
 |---|---|
+| `docs/01-static-export.md` | WordPress を HTML・CSS・JavaScript だけのサイトに書き出し、Pagefind で検索を付ける方法 |
 
 <!-- toc:end -->
 
