@@ -24,6 +24,7 @@ WordPress本体の機能のほか、WordPressと一緒によく使う外部の�
 | 記事 | 内容 |
 |---|---|
 | [WordPress サイトを静的な HTML サイトにする(検索つき)](docs/01-static-export.md) | WordPress を HTML・CSS・JavaScript だけのサイトに書き出し、Pagefind で検索を付ける方法 |
+| [phpinfo とは(攻撃の手がかりになる情報)](docs/02-phpinfo.md) | phpinfo の画面に何が出るか、どの情報が攻撃の手がかりになるか、安全な確かめ方 |
 
 <!-- toc:end -->
 

@@ -84,6 +84,7 @@ claude
 | ファイル | 内容 |
 |---|---|
 | `docs/01-static-export.md` | WordPress を HTML・CSS・JavaScript だけのサイトに書き出し、Pagefind で検索を付ける方法 |
+| `docs/02-phpinfo.md` | phpinfo の画面に何が出るか、どの情報が攻撃の手がかりになるか、安全な確かめ方 |
 
 <!-- toc:end -->
 
